@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/RikiHub/qa-automation-cypress/issues"
   },
-  "homepage": "https://github.com/RikiHub/qa-automation-cypress#readme"
+  "homepage": "https://github.com/RikiHub/qa-automation-cypress#readme",
+  "devDependencies": {
+    "cypress": "^15.10.0"
+  }
 }
